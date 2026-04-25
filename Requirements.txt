@@ -1,0 +1,8 @@
+# Core (built-in, no install needed)
+# re, socket, ssl, json, ipaddress, urllib, argparse, collections, datetime
+
+# Optional — enhances detection accuracy
+python-whois>=0.8.0        # WHOIS domain age lookups
+tldextract>=3.4.0          # Accurate TLD / subdomain parsing
+scikit-learn>=1.3.0        # ML-based classifier (future extension)
+numpy>=1.24.0              # Required by scikit-learn
